@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node src/lib/file/conversionFoundation.test.mjs && node src/lib/document/documentFoundation.test.mjs && node src/lib/media/mediaFoundation.test.mjs"
+    "test": "node src/lib/file/conversionFoundation.test.mjs && node src/lib/document/documentFoundation.test.mjs && node src/lib/media/mediaFoundation.test.mjs && node src/lib/pdf/signatureGeometry.test.mjs"
   },
   "dependencies": {
     "@ffmpeg/core": "^0.12.10",

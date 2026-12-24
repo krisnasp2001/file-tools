@@ -2,6 +2,7 @@ import * as React from "react";
 import { Breadcrumb, BreadcrumbItem } from "@/components/ui/Breadcrumb";
 import { ShieldCheck, Zap } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
+import { ToolQuickFeedback } from "@/components/tools/ToolQuickFeedback";
 
 export interface ToolPageLayoutProps {
   breadcrumbs: BreadcrumbItem[];
@@ -82,6 +83,9 @@ export function ToolPageLayout({
           <div className="mx-auto max-w-4xl">{workspace}</div>
         )}
       </main>
+
+      {/* 3b. Quick Feedback & Share Bar */}
+      <ToolQuickFeedback toolName={title} />
 
       {/* 4. Supporting / Educational / Privacy Section */}
       <section className="mt-16 border-t border-neutral-200 pt-10 dark:border-neutral-800">

@@ -63,12 +63,6 @@ export function Header() {
             >
               {t.common.feedback}
             </Link>
-            <Link
-              href="/donate"
-              className="text-neutral-600 transition-colors hover:text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-400 rounded-sm dark:text-neutral-400 dark:hover:text-neutral-100"
-            >
-              {t.common.donate}
-            </Link>
           </nav>
           <LanguageSelector />
         </div>
@@ -122,13 +116,6 @@ export function Header() {
               className="rounded-md px-3 py-2 text-neutral-700 transition-colors hover:bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-400 dark:text-neutral-200 dark:hover:bg-neutral-900"
             >
               {t.common.feedback}
-            </Link>
-            <Link
-              href="/donate"
-              onClick={() => setMobileMenuOpen(false)}
-              className="rounded-md px-3 py-2 text-neutral-700 transition-colors hover:bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-400 dark:text-neutral-200 dark:hover:bg-neutral-900"
-            >
-              {t.common.donate}
             </Link>
             <div className="pt-2 border-t border-neutral-200 dark:border-neutral-800">
               <LanguageSelector className="w-full justify-between" />
